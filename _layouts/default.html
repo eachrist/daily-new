@@ -6,7 +6,12 @@
 
   {% comment %} jekyll-seo-tag의 기본 JSON-LD는 빼고(아래 커스텀 JSON-LD가 논문 DOI citation·sameAs까지 포함), 나머지 메타 태그만 출력 {% endcomment %}
   {% capture seo_output %}{% seo %}{% endcapture %}
-  {{ seo_output | split: '<script type="application/ld+json">' | first }}
+  {% assign seo_clean = seo_output | split: '<script type="application/ld+json">' | first %}
+  {% if site.google_site_verification and site.google_site_verification != "" %}
+    {% assign gv_from_seo = '<meta name="google-site-verification" content="' | append: site.google_site_verification | append: '" />' %}
+    {% assign seo_clean = seo_clean | replace: gv_from_seo, '' %}
+  {% endif %}
+  {{ seo_clean }}
   {% feed_meta %}
 
   {% if site.google_site_verification and site.google_site_verification != "" %}

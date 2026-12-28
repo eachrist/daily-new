@@ -51,9 +51,9 @@ feed:
 # 값을 채워 넣으면 <head>에 아래 메타 태그가 자동으로 출력됩니다.
 #   <meta name="google-site-verification" content="...">
 #   <meta name="naver-site-verification" content="...">
-# ----------------------------------------------------------------------------
-google_site_verification: ""
-naver_site_verification: ""
+# (값을 비워 두려면 아래 두 줄을 주석 처리된 상태로 두세요. 빈 문자열을 넣으면 빈 메타 태그가 생깁니다.)
+# google_site_verification: "여기에 Google Search Console HTML 태그의 content 값"
+# naver_site_verification: "여기에 네이버 서치어드바이저 HTML 태그의 content 값"
 
 # ----------------------------------------------------------------------------
 # Defaults
