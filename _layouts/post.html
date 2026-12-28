@@ -35,7 +35,7 @@ layout: default
 
   {% if image_path %}
   <figure class="post-hero">
-    <img src="{{ image_path | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1344" height="756" fetchpriority="high">
+    <img src="{{ image_path | relative_url }}" alt="{{ page.image.alt | default: page.title | escape }}" width="{{ page.image.width | default: 1344 }}" height="{{ page.image.height | default: 756 }}" fetchpriority="high">
   </figure>
   {% endif %}
 

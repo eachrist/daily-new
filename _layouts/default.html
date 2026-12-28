@@ -4,12 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  {% seo %}
+  {% comment %} jekyll-seo-tag의 기본 JSON-LD는 빼고(아래 커스텀 JSON-LD가 논문 DOI citation·sameAs까지 포함), 나머지 메타 태그만 출력 {% endcomment %}
+  {% capture seo_output %}{% seo %}{% endcapture %}
+  {{ seo_output | split: '<script type="application/ld+json">' | first }}
   {% feed_meta %}
-
-  <meta property="og:image:alt" content="{{ page.image_alt | default: page.title | default: site.title | escape }}">
-  <meta property="og:site_name" content="{{ site.title | escape }}">
-  <meta property="og:locale" content="ko_KR">
 
   {% if site.google_site_verification and site.google_site_verification != "" %}
   <meta name="google-site-verification" content="{{ site.google_site_verification }}">

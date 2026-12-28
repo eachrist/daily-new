@@ -2,8 +2,11 @@
 layout: post
 title: "격렬한 운동 1분은 중강도 2분이 아니었다 — 7만 3천 명의 손목 데이터가 밝힌 강도별 시간 비율"
 description: "WHO 가이드라인과 웨어러블 앱이 오랫동안 쓴 '격렬한 운동 1분 = 중강도 2분' 공식. UK Biobank 73,485명의 손목 가속도계 데이터가 밝힌 실제 비율은 중강도 4~9분, 저강도 53~156분이었습니다."
-image: /assets/images/2026-12-28/wearable-activity.png
-image_alt: "손목 스마트워치와 가속도계, 그리고 가벼운 산책·계단 오르기·조깅하는 사람들을 그린 활동 강도 측정 개념도"
+image:
+  path: /assets/images/2026-12-28/wearable-activity.png
+  alt: "손목 스마트워치와 가속도계, 그리고 가벼운 산책·계단 오르기·조깅하는 사람들을 그린 활동 강도 측정 개념도"
+  width: 1344
+  height: 756
 date: 2026-12-28 20:32:00 +0900
 categories: [의학, 운동생리학]
 tags: [운동강도, 웨어러블, 가속도계, UKBiobank, 사망률, 심혈관, 제2형당뇨병, 암, NatureCommunications]

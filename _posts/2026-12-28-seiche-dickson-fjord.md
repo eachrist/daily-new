@@ -2,8 +2,11 @@
 layout: post
 title: "지구를 9일 동안 울린 7.9m 물결 — 그린란드 피오르드 세이시를 위성으로 처음 포착하다"
 description: "2023년 가을 전 세계 지진계를 9일간 흔든 92초 주기 신호. 정체는 동그린란드 딕슨 피오르드에 갇힌 높이 7.9m의 세이시(정상파)였고, SWOT 위성이 처음으로 그 출렁임을 직접 관측해 모델 논쟁에 답했습니다."
-image: /assets/images/2026-12-28/seiche-fjord-cross-section.png
-image_alt: "그린란드 피오르드 절벽에서 대규모 산사태가 쏟아진 뒤, 갇힌 물이 좌우로 출렁이는 세이시(정상파) 개념도"
+image:
+  path: /assets/images/2026-12-28/seiche-fjord-cross-section.png
+  alt: "그린란드 피오르드 절벽에서 대규모 산사태가 쏟아진 뒤, 갇힌 물이 좌우로 출렁이는 세이시(정상파) 개념도"
+  width: 1344
+  height: 756
 date: 2026-12-28 20:32:00 +0900
 categories: [지구과학, 해양학]
 tags: [세이시, 정상파, 그린란드, 딕슨피오르드, 산사태, SWOT, 위성고도계, 지진계, NatureCommunications]

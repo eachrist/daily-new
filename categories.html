@@ -3,8 +3,11 @@ layout: default
 title: "카테고리"
 description: "오늘의 흥미로운 논문에 실린 해설을 분야별·태그별로 모아 봅니다."
 permalink: /categories/
-image: /assets/images/2026-12-28/intensity-equivalence-bars.png
-image_alt: "고강도·중강도·저강도 운동의 시간 대비 효율을 막대 길이로 나타낸 개념도"
+image:
+  path: /assets/images/2026-12-28/intensity-equivalence-bars.png
+  alt: "고강도·중강도·저강도 운동의 시간 대비 효율을 막대 길이로 나타낸 개념도"
+  width: 1344
+  height: 756
 ---
 <header class="page-header">
   <p class="page-kicker">분야별 아카이브</p>
@@ -32,7 +35,7 @@ image_alt: "고강도·중강도·저강도 운동의 시간 대비 효율을 �
     <li class="category-post-item">
       <a href="{{ post.url | relative_url }}">
         {% if post_image %}
-        <img class="category-thumb" src="{{ post_image | relative_url }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy" width="1344" height="756">
+        <img class="category-thumb" src="{{ post_image | relative_url }}" alt="{{ post.image.alt | default: post.title | escape }}" loading="lazy" width="1344" height="756">
         {% endif %}
         <div class="category-post-body">
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>

@@ -2,8 +2,11 @@
 layout: default
 title: "오늘의 흥미로운 논문"
 description: "매일 전 분야에서 골라 소개하는 흥미로운 논문 1~2편을 길고 자세한 한국어 해설과 직접 만든 일러스트로 풀어쓰는 논문 블로그."
-image: /assets/images/2026-12-28/seiche-fjord-cross-section.png
-image_alt: "그린란드 피오르드에서 산사태 뒤 물이 좌우로 출렁이는 세이시 개념도"
+image:
+  path: /assets/images/2026-12-28/seiche-fjord-cross-section.png
+  alt: "그린란드 피오르드에서 산사태 뒤 물이 좌우로 출렁이는 세이시 개념도"
+  width: 1344
+  height: 756
 ---
 <section class="hero" aria-labelledby="hero-title">
   <p class="hero-kicker">매일 저녁 · 논문 1~2편</p>
@@ -37,7 +40,7 @@ image_alt: "그린란드 피오르드에서 산사태 뒤 물이 좌우로 출�
       <a class="post-card-link" href="{{ post.url | relative_url }}" itemprop="url">
         {% if post_image %}
         <div class="post-card-thumb">
-          <img src="{{ post_image | relative_url }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy" width="1344" height="756">
+          <img src="{{ post_image | relative_url }}" alt="{{ post.image.alt | default: post.title | escape }}" loading="lazy" width="1344" height="756">
         </div>
         {% endif %}
         <div class="post-card-body">

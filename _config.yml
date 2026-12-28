@@ -40,9 +40,9 @@ feed:
   path: feed.xml
   excerpt_only: false
 
-# Twitter Card — 모든 페이지에 대표 이미지가 있어 summary_large_image 카드로 출력됩니다
-twitter:
-  card: summary_large_image
+# Twitter Card: jekyll-seo-tag가 페이지 대표 이미지(image)가 있는 글·페이지에
+# 자동으로 twitter:card="summary_large_image"와 twitter:image를 출력합니다.
+# (site.twitter를 정의하지 않으면 존재하지 않는 X 계정인 twitter:site가 출력되지 않습니다.)
 
 # ----------------------------------------------------------------------------
 # 검색엔진 소유권 확인 메타 태그
