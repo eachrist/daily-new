@@ -1,0 +1,50 @@
+{% assign canonical_url = page.url | absolute_url %}
+{% assign image_path = page.image.path | default: page.image %}
+{% if image_path contains '://' %}{% assign image_url = image_path %}{% else %}{% assign image_url = image_path | absolute_url %}{% endif %}
+{% assign author_name = page.author | default: site.author.name %}
+{% assign desc = page.description | default: page.excerpt | strip_html | normalize_whitespace %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": {{ canonical_url | jsonify }}
+  },
+  "url": {{ canonical_url | jsonify }},
+  "headline": {{ page.title | jsonify }},
+  "description": {{ desc | jsonify }},
+  "image": [{{ image_url | jsonify }}],
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.date | date_to_xmlschema | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": {{ author_name | jsonify }},
+    "url": {{ site.author.url | jsonify }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{ site.title | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }}
+  },
+  "inLanguage": "ko-KR",
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": {{ '/' | absolute_url | jsonify }},
+    "name": {{ site.title | jsonify }}
+  },
+  "keywords": {{ page.tags | join: ", " | jsonify }},
+  "articleSection": {{ page.categories | join: " · " | jsonify }},
+  "citation": {
+    "@type": "ScholarlyArticle",
+    "name": {{ page.paper_title | default: page.title | jsonify }},
+    "url": {{ page.doi | jsonify }},
+    "sameAs": {{ page.doi | jsonify }},
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": {{ page.journal | default: "" | jsonify }}
+    }
+  },
+  "sameAs": {{ page.doi | jsonify }}
+}
+</script>

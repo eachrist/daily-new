@@ -1,0 +1,85 @@
+---
+layout: default
+---
+{% assign image_path = page.image.path | default: page.image %}
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="post-header">
+    <nav class="breadcrumb" aria-label="위치">
+      <a href="{{ '/' | relative_url }}">홈</a>
+      <span aria-hidden="true">›</span>
+      <a href="{{ '/categories/' | relative_url }}">카테고리</a>
+      {% for category in page.categories %}
+      <span aria-hidden="true">›</span>
+      <a href="{{ '/categories/' | relative_url }}#cat-{{ category | replace: ' ', '-' | uri_escape }}">{{ category }}</a>
+      {% endfor %}
+    </nav>
+
+    <div class="post-category-list">
+      {% for category in page.categories %}
+      <a class="badge" href="{{ '/categories/' | relative_url }}#cat-{{ category | replace: ' ', '-' | uri_escape }}">{{ category }}</a>
+      {% endfor %}
+    </div>
+
+    <h1 class="post-title" itemprop="headline">{{ page.title }}</h1>
+
+    {% if page.description %}
+    <p class="post-lead" itemprop="description">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>
+      {% if page.authors %}<span class="meta-dot" aria-hidden="true">·</span><span>{{ page.authors }}</span>{% endif %}
+      {% if page.journal %}<span class="meta-dot" aria-hidden="true">·</span><span>{{ page.journal }}</span>{% endif %}
+    </div>
+  </header>
+
+  {% if image_path %}
+  <figure class="post-hero">
+    <img src="{{ image_path | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1344" height="756" fetchpriority="high">
+  </figure>
+  {% endif %}
+
+  <div class="post-content prose" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  <footer class="post-footer">
+    <section class="source-box" aria-labelledby="source-title">
+      <h2 class="source-title" id="source-title">📄 원문 논문 정보</h2>
+      <dl class="source-list">
+        {% if page.paper_title %}<div><dt>제목</dt><dd>{{ page.paper_title }}</dd></div>{% endif %}
+        {% if page.authors %}<div><dt>저자</dt><dd>{{ page.authors }}</dd></div>{% endif %}
+        {% if page.journal %}<div><dt>저널</dt><dd>{{ page.journal }}</dd></div>{% endif %}
+        {% if page.doi %}<div><dt>DOI</dt><dd><a href="{{ page.doi }}" target="_blank" rel="noopener noreferrer">{{ page.doi }}</a></dd></div>{% endif %}
+        {% if page.pmc_url %}<div><dt>PMC 전문</dt><dd><a href="{{ page.pmc_url }}" target="_blank" rel="noopener noreferrer">{{ page.pmc_url }}</a></dd></div>{% endif %}
+        {% if page.correction %}<div><dt>정정 공지</dt><dd><a href="{{ page.correction }}" target="_blank" rel="noopener noreferrer">{{ page.correction }}</a></dd></div>{% endif %}
+      </dl>
+      <p class="source-note">이 글은 위 논문의 원문·초록을 바탕으로 작성한 해설이며, 글 속 일러스트는 이 아카이브에서 직접 생성한 개념도입니다.</p>
+    </section>
+
+    {% if page.tags.size > 0 %}
+    <ul class="post-tags" aria-label="태그">
+      {% for tag in page.tags %}
+      <li><span class="tag">#{{ tag }}</span></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+
+    <nav class="post-nav" aria-label="이전·다음 글">
+      {% if page.previous %}
+      <a class="post-nav-item post-nav-prev" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav-label">← 이전 글</span>
+        <span class="post-nav-title">{{ page.previous.title }}</span>
+      </a>
+      {% else %}<span></span>{% endif %}
+      {% if page.next %}
+      <a class="post-nav-item post-nav-next" href="{{ page.next.url | relative_url }}">
+        <span class="post-nav-label">다음 글 →</span>
+        <span class="post-nav-title">{{ page.next.title }}</span>
+      </a>
+      {% endif %}
+    </nav>
+
+    <p class="back-link"><a href="{{ '/' | relative_url }}">← 모든 논문 해설로 돌아가기</a></p>
+  </footer>
+</article>

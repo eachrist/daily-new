@@ -1,0 +1,71 @@
+# ============================================================================
+# 오늘의 흥미로운 논문 — Jekyll site configuration (GitHub Pages)
+# ============================================================================
+
+title: "오늘의 흥미로운 논문"
+tagline: "매일 한두 편, 세상을 조금 다르게 보는 과학 이야기"
+description: "매일 전 분야에서 골라 소개하는 흥미로운 논문 1~2편을 길고 자세한 한국어 해설과 직접 만든 일러스트로 풀어쓰는 논문 블로그."
+url: "https://eachrist.github.io"
+baseurl: "/daily-new"
+lang: ko_KR
+locale: ko_KR
+timezone: Asia/Seoul
+
+author:
+  name: 이광석
+  url: https://github.com/eachrist
+
+# ----------------------------------------------------------------------------
+# Build settings
+# ----------------------------------------------------------------------------
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+permalink: /posts/:title/
+future: false
+show_drafts: false
+
+# GitHub Pages가 기본으로 지원하는 SEO 플러그인
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  path: feed.xml
+  excerpt_only: false
+
+# Twitter Card — 모든 페이지에 대표 이미지가 있어 summary_large_image 카드로 출력됩니다
+twitter:
+  card: summary_large_image
+
+# ----------------------------------------------------------------------------
+# 검색엔진 소유권 확인 메타 태그
+#   - Google Search Console > 소유권 확인 > HTML 태그의 content 값
+#   - 네이버 서치어드바이저 > 사이트 등록 > HTML 태그의 content 값
+# 값을 채워 넣으면 <head>에 아래 메타 태그가 자동으로 출력됩니다.
+#   <meta name="google-site-verification" content="...">
+#   <meta name="naver-site-verification" content="...">
+# ----------------------------------------------------------------------------
+google_site_verification: ""
+naver_site_verification: ""
+
+# ----------------------------------------------------------------------------
+# Defaults
+# ----------------------------------------------------------------------------
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "이광석"
+  - scope:
+      path: ""
+    values:
+      layout: "default"

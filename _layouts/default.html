@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  {% seo %}
+  {% feed_meta %}
+
+  <meta property="og:image:alt" content="{{ page.image_alt | default: page.title | default: site.title | escape }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:locale" content="ko_KR">
+
+  {% if site.google_site_verification and site.google_site_verification != "" %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+  {% endif %}
+  {% if site.naver_site_verification and site.naver_site_verification != "" %}
+  <meta name="naver-site-verification" content="{{ site.naver_site_verification }}">
+  {% endif %}
+
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%AC%3C/text%3E%3C/svg%3E">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('dp-theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  {% if page.layout == 'post' %}{% include jsonld-post.html %}{% endif %}
+  {% if page.url == '/' or page.url == '/index.html' %}{% include jsonld-website.html %}{% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈으로">
+        <span class="brand-mark" aria-hidden="true">🔬</span>
+        <span class="brand-text">{{ site.title }}</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>홈</a>
+        <a href="{{ '/categories/' | relative_url }}"{% if page.url == '/categories/' %} aria-current="page"{% endif %}>카테고리</a>
+        <a href="{{ '/feed.xml' | relative_url }}" rel="alternate" type="application/atom+xml" title="{{ site.title }} RSS">RSS</a>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="라이트·다크 테마 전환" title="라이트·다크 테마 전환">
+          <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">{{ site.title }} · {{ site.author.name }}</p>
+      <p class="footer-meta">
+        매일 전 분야에서 고른 논문을 길게 풀어쓰는 아카이브 ·
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a> ·
+        <a href="{{ '/sitemap.xml' | relative_url }}">사이트맵</a> ·
+        <a href="https://github.com/eachrist/daily-new" rel="noopener">GitHub</a>
+      </p>
+      <p class="footer-copy">© 2026 {{ site.author.name }}. 논문 해설 속 일러스트는 이 아카이브에서 직접 생성했습니다.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      var root = document.documentElement;
+      function current() {
+        var t = root.getAttribute('data-theme');
+        if (t) return t;
+        return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      }
+      function syncLabel() {
+        var isDark = current() === 'dark';
+        btn.setAttribute('aria-label', isDark ? '라이트 모드로 전환' : '다크 모드로 전환');
+        btn.setAttribute('title', isDark ? '라이트 모드로 전환' : '다크 모드로 전환');
+        btn.querySelector('.theme-toggle-icon').textContent = isDark ? '☀' : '☾';
+      }
+      btn.addEventListener('click', function () {
+        var next = current() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('dp-theme', next); } catch (e) {}
+        syncLabel();
+      });
+      syncLabel();
+    })();
+  </script>
+</body>
+</html>

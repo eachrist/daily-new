@@ -1,0 +1,60 @@
+---
+layout: default
+title: "카테고리"
+description: "오늘의 흥미로운 논문에 실린 해설을 분야별·태그별로 모아 봅니다."
+permalink: /categories/
+image: /assets/images/2026-12-28/intensity-equivalence-bars.png
+image_alt: "고강도·중강도·저강도 운동의 시간 대비 효율을 막대 길이로 나타낸 개념도"
+---
+<header class="page-header">
+  <p class="page-kicker">분야별 아카이브</p>
+  <h1 class="page-title">카테고리</h1>
+  <p class="page-desc">지금까지 <strong>{{ site.posts.size }}편</strong>의 논문 해설을 <strong>{{ site.categories.size }}개</strong> 분야로 모았습니다. 분야를 누르면 해당 해설 목록으로 바로 이동합니다.</p>
+</header>
+
+{% assign sorted_categories = site.categories | sort %}
+<nav class="category-nav" aria-label="카테고리 바로가기">
+  <ul class="chip-list">
+    {% for category in sorted_categories %}
+    <li><a class="chip chip-lg" href="#cat-{{ category[0] | replace: ' ', '-' | uri_escape }}">{{ category[0] }} <span class="chip-count">{{ category[1].size }}</span></a></li>
+    {% endfor %}
+  </ul>
+</nav>
+
+{% for category in sorted_categories %}
+{% assign cat_name = category[0] %}
+{% assign cat_anchor = cat_name | replace: ' ', '-' %}
+<section class="category-section" id="cat-{{ cat_anchor }}" aria-labelledby="heading-{{ cat_anchor }}">
+  <h2 class="category-heading" id="heading-{{ cat_anchor }}">{{ cat_name }} <span class="count">{{ category[1].size }}편</span></h2>
+  <ul class="category-post-list">
+    {% for post in category[1] %}
+    {% assign post_image = post.image.path | default: post.image %}
+    <li class="category-post-item">
+      <a href="{{ post.url | relative_url }}">
+        {% if post_image %}
+        <img class="category-thumb" src="{{ post_image | relative_url }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy" width="1344" height="756">
+        {% endif %}
+        <div class="category-post-body">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+          <strong class="category-post-title">{{ post.title }}</strong>
+          <span class="category-post-desc">{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</span>
+          <span class="category-post-tags">{% for tag in post.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}</span>
+        </div>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<section class="tag-cloud-section" aria-labelledby="tag-cloud-title">
+  <h2 class="category-heading" id="tag-cloud-title">태그</h2>
+  <ul class="tag-cloud">
+    {% assign sorted_tags = site.tags | sort %}
+    {% for tag in sorted_tags %}
+    <li><span class="tag tag-lg">#{{ tag[0] }} <span class="chip-count">{{ tag[1].size }}</span></span></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<p class="back-link"><a href="{{ '/' | relative_url }}">← 모든 논문 해설로 돌아가기</a></p>
