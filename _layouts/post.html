@@ -39,6 +39,22 @@ layout: default
   </figure>
   {% endif %}
 
+  {% if page.youtube_id %}
+  <section class="post-video" aria-label="관련 유튜브 영상">
+    <p class="video-label">🎬 이 글의 영상 해설 · <a href="https://www.youtube.com/watch?v={{ page.youtube_id }}" target="_blank" rel="noopener noreferrer">YouTube에서 보기</a></p>
+    <div class="video-embed">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/{{ page.youtube_id }}"
+        title="{{ page.title | escape }} 유튜브 영상"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+  {% endif %}
+
   <div class="post-content prose" itemprop="articleBody">
     {{ content }}
   </div>

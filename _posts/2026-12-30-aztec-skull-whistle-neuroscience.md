@@ -16,6 +16,7 @@ paper_title: "Psychoacoustic and Archeoacoustic nature of ancient Aztec skull wh
 doi: "https://doi.org/10.1038/s44271-024-00157-7"
 pmc_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11555264/"
 author: "이광석"
+youtube_id: "hHr8V2gJSY0"
 ---
 
 인터넷에서 ‘아즈텍 죽음의 호루라기(Aztec death whistle)’ 영상을 한 번이라도 들어 본 사람이라면, 그 소리를 쉽게 잊지 못한다. 사람 비명 같기도 하고, 겨울밤 협곡을 가르는 날카로운 바람 같기도 하고, 공포 영화 효과음처럼 등골이 서늘해지는 소리가 손바닥만 한 점토 덩어리에서 터져 나온다. 대중 문화에서는 종종 “아즈텍 전사들이 전쟁터에서 수백 개씩 불어 적들을 겁주기 위해 썼다”는 이야기가 따라붙는다.

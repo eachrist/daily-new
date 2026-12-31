@@ -16,6 +16,7 @@ paper_title: "Confined colloidal droplets dry to form circular mazes"
 doi: "https://doi.org/10.1073/pnas.2508363122"
 pmc_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12358886/"
 author: "이광석"
+youtube_id: "Hk2kB--1kWs"
 ---
 
 커피를 한 방울 흘렸다가 그대로 마르게 두면, 가운데는 흐릿하고 가장자리만 짙게 남은 갈색 고리가 생긴다. 물리학에서는 이 익숙한 현상을 **커피 링 효과(coffee-stain effect)**라고 부른다. 1997년 Deegan 연구진이 《Nature》에 원리를 밝혀낸 뒤, 잉크젯 인쇄나 코팅 공정에서는 이 고리를 없애거나 조절하는 것이 오랜 숙제였다.

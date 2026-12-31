@@ -16,6 +16,7 @@ paper_title: "Slower searching yields higher efficiency: A case study of taxi dr
 doi: "https://doi.org/10.1073/pnas.2502965122"
 pmc_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595497/"
 author: "이광석"
+youtube_id: "YHcajN7xv-Q"
 ---
 
 빈 택시로 도심을 돌며 승객을 찾는 기사라고 생각해 보자. 손님을 한 명이라도 더 태우려면 어떻게 움직여야 할까? 많은 사람이 떠올리는 답은 비슷하다. “최대한 빨리 많은 거리를 훑어야 확률이 올라간다.” 실제로 바쁜 도심에서는 속도를 내며 큰 도로를 길게 달리는 빈 택시를 흔히 본다.

@@ -16,6 +16,7 @@ paper_title: "Observations of the seiche that shook the world"
 doi: "https://doi.org/10.1038/s41467-025-59851-7"
 pmc_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12134380/"
 author: "이광석"
+youtube_id: "8L6k80-Swl0"
 ---
 
 2023년 9월 16일, 세계 곳곳의 지진계가 동시에 낯선 리듬을 기록하기 시작했다. 1초에 약 0.0109번, **10.88 mHz** — 한 번 흔들리고 다시 흔들리기까지 **약 92초**가 걸리는 아주 느긋한 진동이었다. 지진이라면 보통 몇 분, 길어도 몇 시간 안에 잦아들기 마련인데, 이 신호는 무려 **9일 동안** 꺼지지 않았다. 아이슬란드에서 호주까지, 멀리 떨어진 관측소들이 같은 박자를 받아 적고 있었다.

@@ -16,6 +16,7 @@ paper_title: "Fair Coins Tend to Land on the Same Side They Started: Evidence fr
 doi: "https://doi.org/10.1080/01621459.2025.2516210"
 pmc_url: "https://arxiv.org/abs/2310.04153"
 author: "이광석"
+youtube_id: "Cv16QGeVFQQ"
 ---
 
 내기할 때 가장 공정한 방법 하면 누구나 떠올리는 게 동전 던지기다. 확률 교과서 첫 장에 단골로 등장하고, 로마 시대에도, 1903년 라이트 형제가 첫 비행을 누가 먼저 시도할지 정할 때도, 심지어 축구 국제대회 준결승 승부를 가를 때도 동전이 공중을 갈랐다. 앞면 아니면 뒷면, 정확히 50 대 50. 우리는 당연히 그렇게 믿어 왔다.
