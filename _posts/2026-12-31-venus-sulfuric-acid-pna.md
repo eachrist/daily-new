@@ -15,6 +15,7 @@ authors: "Janusz J. Petkowski, Sara Seager, Maxwell D. Seager, William Bains 외
 journal: "Science Advances 11(13): eadr0006 (2025)"
 doi: "https://doi.org/10.1126/sciadv.adr0006"
 pmc_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11939054/"
+youtube_id: "TbPsFhEI9H4"
 ---
 
 우주 어딘가에 생명체가 살 수 있는지 찾을 때, 과학자들이 제일 먼저 확인하는 조건은 **‘물’**입니다. 그래서 땅 표면이 427°C 넘게 펄펄 끓고, 하늘에는 **진한 황산 구름**이 가득한 금성은 오랫동안 생명이 살 수 없는 지옥 같은 별 취급을 받아 왔습니다.
