@@ -15,6 +15,7 @@ authors: "Lieven A. Schenk, Tahmine Fadai, Christian Büchel"
 journal: "Brain 147(8): 2643–2651 (2024)"
 doi: "https://doi.org/10.1093/brain/awae132"
 pmc_url: "https://pubmed.ncbi.nlm.nih.gov/38701224/"
+youtube_id: "OrUDOR2Z-Fg"
 ---
 
 감기약을 먹었는데 살짝 속이 쓰리거나, 연고를 발랐는데 피부가 화끈거리면 우리는 이런 생각을 할 때가 있습니다. **"어, 좀 따갑네? 약이 독해서 잘 들으려나 보다."**

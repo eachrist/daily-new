@@ -14,6 +14,7 @@ paper_title: "Squeaking at soft–rigid frictional interfaces"
 authors: "Adel Djellouli, Gabriele Albertini, Jackson Wilt, Vincent Tournat, David Weitz, Shmuel Rubinstein, Katia Bertoldi"
 journal: "Nature 650: 891–897 (2026)"
 doi: "https://doi.org/10.1038/s41586-026-10132-3"
+youtube_id: "6m7L29sCdhw"
 ---
 
 농구 경기를 볼 때 빼놓을 수 없는 소리가 있습니다. 선수들이 급하게 방향을 틀 때마다 체육관 바닥에 울려 퍼지는 **“끽! 끽!”** 하는 날카로운 소리입니다.
